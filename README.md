@@ -4,7 +4,7 @@ This project demonstrates how to set up a **Node.js application** connected to a
 
 ---
 
-## 📁 Project Structur
+## 📁 Project Structure
 node-app/
 ├── Dockerfile
 ├── docker-compose.yml
