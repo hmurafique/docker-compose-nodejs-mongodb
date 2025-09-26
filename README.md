@@ -5,12 +5,14 @@ This project demonstrates how to set up a **Node.js application** connected to a
 ---
 
 ## 📁 Project Structure
+```bash
 node-app/
 ├── Dockerfile
 ├── docker-compose.yml
 ├── server.js
 ├── package.json
 └── README.md
+```
 
 ---
 
